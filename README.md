@@ -16,7 +16,8 @@ pip install -r requirements.txt
 cp .env.example .env        # then put your key after ANTHROPIC_API_KEY=
 ```
 
-The database path comes from `CLAIMS_DB`. Without it, `claims.duckdb` in this folder is used.
+The database is not in this repository. Set `CLAIMS_DB` to its path, or copy `claims.duckdb` into
+this folder (used when `CLAIMS_DB` is unset).
 Real environment variables always win over `.env`.
 
 ## Run

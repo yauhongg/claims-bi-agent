@@ -26,7 +26,7 @@ VIEWS_SQL = Path(__file__).with_name("views.sql").read_text()
 def connect(as_of=None):
     """Open a session over CLAIMS_DB with the clean views. as_of (YYYY-MM-DD) is "today" for the
     views; run_sql.py passes none."""
-    # ponytail: copies the whole database into memory (fine for MBs); for a big database use a
+    # Note: copies the whole database into memory (fine for MBs); for a big database use a
     # database user or view without the column instead.
     con = duckdb.connect()
     path = db_path().replace("'", "''")  # escape quotes for the SQL string literal
