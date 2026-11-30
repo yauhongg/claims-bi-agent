@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+trace*.jsonl
+# Assignment materials: provided separately, not ours to publish
+*.pdf
+*.duckdb
+csv/
+starter/
+schema.sql
+eval/runs/
